@@ -1,0 +1,17 @@
+[project]
+name = "ai4education_simple"
+version = "0.1.0"
+description = "A minimal AI agent for education"
+requires-python = ">=3.11,<3.12"
+
+dependencies = [
+  "python-dotenv>=1.0.1",
+  "httpx>=0.27.0",
+]
+
+[tool.uv]
+package = true
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
